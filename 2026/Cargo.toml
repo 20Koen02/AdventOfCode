@@ -1,0 +1,19 @@
+[workspace]
+members = ["day-01"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+
+[workspace.dependencies]
+rayon = "1.12.0"
+itertools = "0.15.0"
+regex = "1.13.2"
+fancy-regex = "0.20.2"
+cached = "4.2.0"
+pathfinding = "4.17.0"
+colored = "3.1.1"
+itoa = "1.0.19"
+glam = "0.34.3"
+z3 = "0.25.0"
+helper = { path = "./helper" }

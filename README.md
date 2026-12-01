@@ -7,6 +7,7 @@ Advent of Code is an Advent calendar of small programming puzzles for a variety 
 ```rs
                  1111111111222222
         1234567890123456789012345
+2026)   *           -------------   (02⭐)
 2025)   ************-------------   (24⭐)
 2024)   *************************   (50⭐)
 2023)   ***************             (30⭐)
@@ -15,5 +16,5 @@ Advent of Code is an Advent calendar of small programming puzzles for a variety 
 2020)   *******************         (38⭐)
 2019)   ********                    (16⭐)
 
-Total: 236⭐
+Total: 238⭐
 ```
