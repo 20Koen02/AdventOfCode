@@ -1,5 +1,6 @@
 [workspace]
-members = ["day-01", "day-02"]
+members = ["day-01", "day-02", "day-03", "day-04"]
+resolver = "3"
 
 [workspace.package]
 version = "1.0.0"
