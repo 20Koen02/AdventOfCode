@@ -50,8 +50,8 @@ fn part_two(input: &str) -> usize {
 
 fn main() {
     assert_eq!(part_one(TEST_INPUT), 16);
-    solved!("Day 3 part one {}", part_one(INPUT), 7960);
+    solved!("Day 4 part one {}", part_one(INPUT), 7960);
 
     assert_eq!(part_two(TEST_INPUT_2), 16);
-    solved!("Day 3 part two {}", part_two(INPUT), 1681);
+    solved!("Day 4 part two {}", part_two(INPUT), 1681);
 }
