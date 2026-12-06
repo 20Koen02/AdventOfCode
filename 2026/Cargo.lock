@@ -39,6 +39,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-06"
+version = "1.0.0"
+dependencies = [
+ "helper",
+ "itertools",
+]
+
+[[package]]
 name = "either"
 version = "1.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
